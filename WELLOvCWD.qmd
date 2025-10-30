@@ -1,0 +1,87 @@
+---
+title: "WELLOvCWD"
+author: "Ani Belsare"
+format: html
+editor: visual
+bibliography: references.bib
+---
+
+## Optimizing the surveillance and management of CWD on Tribal lands for the preservation of culture and food sovereignty
+
+CWD threatens the food sovereignty and cultural heritage of Tribal nations. Yet, Tribal nations are often left out of decisions related to CWD management and control. In recognizing that CWD control requires community participation, the wildlife agencies of White Earth Nation and Leech Lake Band of Ojibwe, located within 15 mi of recent CWD detections, seek to effectively engage their communities on CWD. Using community engaged participatory research, we will leverage existing tools for the optimization of surveillance, management and outreach such that Tribal natural resource agencies and community members are empowered in the control of CWD on Tribal lands.
+
+------------------------------------------------------------------------
+
+#### Objective 1: estimate probability of detecting chronic wasting disease on Tribal lands
+
+-   What is detection probability?
+
+    -   The probability of detecting CWD if it is present at a hypothesized prevalence
+
+-   Likelihood of undetected CWD: Using zero sample prevalence to estimate likelihood of undetected CWD
+
+    -   If a subset of deer in a population are tested for CWD and all tests are negative, what is the likelihood of undetected CWD in this facility?
+
+------------------------------------------------------------------------
+
+#### Objective 2: Compare the effect of various management actions on long term CWD prevalence on Tribal Lands
+
+Results of this objective can be used to understand the transmission and spread of CWD under different CWD management scenarios (e.g., hunting mortality, post-harvest density, age and sex ratio). By adapting a series of agent-based modeling tools to local deer populations and incorporating Tribal hunter responses to management, we will collaborate with Tribal biologists to prioritize management decisions proposed in draft CWD response plans for Tribal Lands.
+
+-   CWD establishment probability/outbreak probability
+
+-   CWD outbreak phases
+
+-   Stochastic fadeout
+
+-   Premptive strategies: [@belsare2021]
+
+------------------------------------------------------------------------
+
+#### Objective 3: Integrate community knowledge and priorities into agent-based modeling scenarios of CWD management on Tribal Lands.
+
+-   Participatory modeling
+
+-   Workshops for scenario development
+
+------------------------------------------------------------------------
+
+------------------------------------------------------------------------
+
++-------------------------+-------+-------+-------+-------+-------+-------+
+|                         | 2017  | 2018  | 2019  | 2020  | 2021  | 2022  |
++-------------------------+-------+-------+-------+-------+-------+-------+
+| Pre-harvest population  | 13    | 14    | 13    | 13    | 15    | 17    |
+|                         |       |       |       |       |       |       |
+| (per sq mile)           |       |       |       |       |       |       |
++-------------------------+-------+-------+-------+-------+-------+-------+
+| Post-harvest population | 11    | 12    | 11    | 12    | 14    | 16    |
+|                         |       |       |       |       |       |       |
+| (per sq mile)           |       |       |       |       |       |       |
++-------------------------+-------+-------+-------+-------+-------+-------+
+
+#### Sex and age-class
+
+Adult male deer: 20%
+
+Adult female deer: 40%
+
+Adult doe:buck ratio: 2:1
+
+Fawns: 25%; 1:1 male: female
+
+Yearlings: 15%; 1:1 male: female
+
+------------------------------------------------------------------------
+
+**Winter mortality**
+
+Occurs in March every year of the model run
+
+[MNDNR How winter impacts deer survival?](https://www.dnr.state.mn.us/mammals/deer/management/wsi.html#:~:text=Lower%20deer%20mortality%20may%20be,below%2C%20that%20influence%20deer%20survival.)
+
+Based on 36 years of data from winter conditions across deer permit areas in the northern forest zone, 25% of winters had values of 50 or less (mild winters); 50% of winters had values of 51 to 119 (moderate winters); and 25% of winters had values of 120 or higher (severe winters).
+
+[MNDNR winter survival and cause-specific mortality of WTD](https://files.dnr.state.mn.us/wildlife/research/summaries/2019/ungulates/2019ug008.pdf)
+
+Typically, adult female deer enter winter in the best physical condition (i.e., most replete fat reserves), and thus have the lowest hazard risk or highest probability of surviving winter compared to fawns and adult males (Mautz 1984, Robbins 1993, DelGiudice et al. 2002).
