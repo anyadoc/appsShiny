@@ -3,7 +3,7 @@ title: "WELLOvCWD"
 author: "Ani Belsare"
 format: html
 editor: visual
-bibliography: references.bib
+
 ---
 
 ## Optimizing the surveillance and management of CWD on Tribal lands for the preservation of culture and food sovereignty
@@ -85,3 +85,4 @@ Based on 36 years of data from winter conditions across deer permit areas in the
 [MNDNR winter survival and cause-specific mortality of WTD](https://files.dnr.state.mn.us/wildlife/research/summaries/2019/ungulates/2019ug008.pdf)
 
 Typically, adult female deer enter winter in the best physical condition (i.e., most replete fat reserves), and thus have the lowest hazard risk or highest probability of surviving winter compared to fawns and adult males (Mautz 1984, Robbins 1993, DelGiudice et al. 2002).
+
